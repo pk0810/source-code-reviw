@@ -1,0 +1,10 @@
+{
+  "label": "ASP.NET Core",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "/asp-net-core/",
+    "title": "ASP.NET Core Security Issues",
+    "description": "Triage documentation for common ASP.NET Core vulnerabilities."
+  }
+}

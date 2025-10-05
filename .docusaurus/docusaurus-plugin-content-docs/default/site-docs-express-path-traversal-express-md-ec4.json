@@ -1,0 +1,48 @@
+{
+  "id": "Express/express-path-traversal",
+  "title": "Path Traversal in Express.js",
+  "description": "Path Traversal from user-controlled file paths in Express.js.",
+  "source": "@site/docs/Express/path-traversal-express.md",
+  "sourceDirName": "Express",
+  "slug": "/Express/express-path-traversal",
+  "permalink": "/docs/Express/express-path-traversal",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "express",
+      "permalink": "/docs/tags/express"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "express-path-traversal",
+    "title": "Path Traversal in Express.js",
+    "description": "Path Traversal from user-controlled file paths in Express.js.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "express"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Insecure Deserialization in Express.js",
+    "permalink": "/docs/Express/express-insecure-deserialization"
+  },
+  "next": {
+    "title": "SQL Injection in Express.js",
+    "permalink": "/docs/Express/express-sql-injection"
+  }
+}

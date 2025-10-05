@@ -1,0 +1,27 @@
+{
+  "id": "triage/triage-setup",
+  "title": "Local Setup Guide",
+  "description": "Follow these steps to run the Internal Triage Docs locally and contribute new documentation content.",
+  "source": "@site/docs/triage/setup.md",
+  "sourceDirName": "triage",
+  "slug": "/triage/triage-setup",
+  "permalink": "/docs/triage/triage-setup",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "triage-setup",
+    "title": "Local Setup Guide",
+    "sidebar_label": "Setup"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Overview",
+    "permalink": "/docs/triage/"
+  },
+  "next": {
+    "title": "Troubleshooting",
+    "permalink": "/docs/triage/triage-troubleshooting"
+  }
+}

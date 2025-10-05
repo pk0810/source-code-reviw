@@ -1,0 +1,10 @@
+{
+  "label": "Django",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "/django/",
+    "title": "Django Security Issues",
+    "description": "Triage documentation for common Django vulnerabilities."
+  }
+}

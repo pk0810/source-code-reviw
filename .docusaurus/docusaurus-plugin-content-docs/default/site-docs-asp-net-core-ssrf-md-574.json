@@ -1,0 +1,54 @@
+{
+  "id": "Asp-net-core/ssrf-aspnetcore",
+  "title": "Server-Side Request Forgery (SSRF) in ASP.NET Core",
+  "description": "Vulnerability triage playbook entry for Server‑Side Request Forgery (SSRF) in ASP.NET Core — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/Asp-net-core/SSRF.md",
+  "sourceDirName": "Asp-net-core",
+  "slug": "/Asp-net-core/ssrf-aspnetcore",
+  "permalink": "/docs/Asp-net-core/ssrf-aspnetcore",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "ssrf",
+      "permalink": "/docs/tags/ssrf"
+    },
+    {
+      "inline": true,
+      "label": "aspnetcore",
+      "permalink": "/docs/tags/aspnetcore"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "ssrf-aspnetcore",
+    "title": "Server-Side Request Forgery (SSRF) in ASP.NET Core",
+    "description": "Vulnerability triage playbook entry for Server‑Side Request Forgery (SSRF) in ASP.NET Core — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "ssrf",
+      "aspnetcore"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Cross-Site Scripting (XSS) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/xss-aspnetcore"
+  },
+  "next": {
+    "title": "Cross‑Site Request Forgery (CSRF) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/csrf-aspnetcore"
+  }
+}

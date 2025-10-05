@@ -1,0 +1,54 @@
+{
+  "id": "django/django-xxe",
+  "title": "XXE in Django",
+  "description": "Vulnerability triage playbook entry for XML External Entity (XXE) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/django/xxe.md",
+  "sourceDirName": "django",
+  "slug": "/django/django-xxe",
+  "permalink": "/docs/django/django-xxe",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "xxe",
+      "permalink": "/docs/tags/xxe"
+    },
+    {
+      "inline": true,
+      "label": "django",
+      "permalink": "/docs/tags/django"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "django-xxe",
+    "title": "XXE in Django",
+    "description": "Vulnerability triage playbook entry for XML External Entity (XXE) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "xxe",
+      "django"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "XSS in Django",
+    "permalink": "/docs/django/django-xss"
+  },
+  "next": {
+    "title": "Express",
+    "permalink": "/docs/express/"
+  }
+}

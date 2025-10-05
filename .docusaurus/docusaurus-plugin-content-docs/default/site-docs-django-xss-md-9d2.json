@@ -1,0 +1,54 @@
+{
+  "id": "django/django-xss",
+  "title": "XSS in Django",
+  "description": "Vulnerability triage playbook entry for Cross‑Site Scripting (XSS) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/django/xss.md",
+  "sourceDirName": "django",
+  "slug": "/django/django-xss",
+  "permalink": "/docs/django/django-xss",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "xss",
+      "permalink": "/docs/tags/xss"
+    },
+    {
+      "inline": true,
+      "label": "django",
+      "permalink": "/docs/tags/django"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "django-xss",
+    "title": "XSS in Django",
+    "description": "Vulnerability triage playbook entry for Cross‑Site Scripting (XSS) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "xss",
+      "django"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "SSRF in Django",
+    "permalink": "/docs/django/django-ssrf"
+  },
+  "next": {
+    "title": "XXE in Django",
+    "permalink": "/docs/django/django-xxe"
+  }
+}

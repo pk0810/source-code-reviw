@@ -1,0 +1,54 @@
+{
+  "id": "Asp-net-core/insecure-deserialization-aspnetcore",
+  "title": "Insecure Deserialization in ASP.NET Core",
+  "description": "Vulnerability triage playbook entry for Insecure Deserialization in ASP.NET Core — attack scenarios, detection clues, and mitigation strategies.",
+  "source": "@site/docs/Asp-net-core/insecure-deserialization.md",
+  "sourceDirName": "Asp-net-core",
+  "slug": "/Asp-net-core/insecure-deserialization-aspnetcore",
+  "permalink": "/docs/Asp-net-core/insecure-deserialization-aspnetcore",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "insecure-deserialization",
+      "permalink": "/docs/tags/insecure-deserialization"
+    },
+    {
+      "inline": true,
+      "label": "aspnetcore",
+      "permalink": "/docs/tags/aspnetcore"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "insecure-deserialization-aspnetcore",
+    "title": "Insecure Deserialization in ASP.NET Core",
+    "description": "Vulnerability triage playbook entry for Insecure Deserialization in ASP.NET Core — attack scenarios, detection clues, and mitigation strategies.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "insecure-deserialization",
+      "aspnetcore"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Cross‑Site Request Forgery (CSRF) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/csrf-aspnetcore"
+  },
+  "next": {
+    "title": "django",
+    "permalink": "/docs/django/"
+  }
+}

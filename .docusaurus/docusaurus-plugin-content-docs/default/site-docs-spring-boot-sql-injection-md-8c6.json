@@ -1,0 +1,48 @@
+{
+  "id": "spring-boot/spring-boot-sql-injection",
+  "title": "SQL Injection",
+  "description": "🛡 SQL Injection — Spring Boot Vulnerability Triaging Playbook Entry",
+  "source": "@site/docs/spring-boot/sql-injection.md",
+  "sourceDirName": "spring-boot",
+  "slug": "/spring-boot/spring-boot-sql-injection",
+  "permalink": "/docs/spring-boot/spring-boot-sql-injection",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "sql-injection",
+      "permalink": "/docs/tags/sql-injection"
+    },
+    {
+      "inline": true,
+      "label": "database",
+      "permalink": "/docs/tags/database"
+    },
+    {
+      "inline": true,
+      "label": "spring-boot",
+      "permalink": "/docs/tags/spring-boot"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "spring-boot-sql-injection",
+    "title": "SQL Injection",
+    "sidebar_label": "SQL Injection",
+    "tags": [
+      "sql-injection",
+      "database",
+      "spring-boot"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Hardcoded Secrets",
+    "permalink": "/docs/spring-boot/spring-boot-hardcoded-secrets"
+  },
+  "next": {
+    "title": "Path Traversal",
+    "permalink": "/docs/spring-boot/spring-boot-path-traversal"
+  }
+}

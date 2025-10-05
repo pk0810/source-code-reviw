@@ -1,0 +1,54 @@
+{
+  "id": "Asp-net-core/sql-injection-aspnetcore",
+  "title": "SQL Injection in ASP.NET Core",
+  "description": "Vulnerability triage playbook entry for SQL Injection in ASP.NET Core applications, including attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/Asp-net-core/sql-injection.md",
+  "sourceDirName": "Asp-net-core",
+  "slug": "/Asp-net-core/sql-injection-aspnetcore",
+  "permalink": "/docs/Asp-net-core/sql-injection-aspnetcore",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "sql-injection",
+      "permalink": "/docs/tags/sql-injection"
+    },
+    {
+      "inline": true,
+      "label": "aspnetcore",
+      "permalink": "/docs/tags/aspnetcore"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "sql-injection-aspnetcore",
+    "title": "SQL Injection in ASP.NET Core",
+    "description": "Vulnerability triage playbook entry for SQL Injection in ASP.NET Core applications, including attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "sql-injection",
+      "aspnetcore"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Asp-net-core",
+    "permalink": "/docs/asp-net-core/"
+  },
+  "next": {
+    "title": "XML External Entity (XXE) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/xxe-aspnetcore"
+  }
+}

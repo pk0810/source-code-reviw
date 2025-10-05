@@ -1,0 +1,44 @@
+{
+  "id": "Express/express-xxe",
+  "title": "XML External Entity (XXE) in Express.js",
+  "description": "XXE risks when parsing XML in Node/Express.",
+  "source": "@site/docs/Express/xxe-express.md",
+  "sourceDirName": "Express",
+  "slug": "/Express/express-xxe",
+  "permalink": "/docs/Express/express-xxe",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "express",
+      "permalink": "/docs/tags/express"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "express-xxe",
+    "title": "XML External Entity (XXE) in Express.js",
+    "description": "XXE risks when parsing XML in Node/Express.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "express"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Cross-Site Scripting (XSS) in Express.js",
+    "permalink": "/docs/Express/express-xss"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Express/express-insecure-deserialization",
+  "title": "Insecure Deserialization in Express.js",
+  "description": "Description",
+  "source": "@site/docs/Express/insecure-deserialization-express.md",
+  "sourceDirName": "Express",
+  "slug": "/Express/express-insecure-deserialization",
+  "permalink": "/docs/Express/express-insecure-deserialization",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "express",
+      "permalink": "/docs/tags/express"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "express-insecure-deserialization",
+    "title": "Insecure Deserialization in Express.js",
+    "tags": [
+      "security",
+      "vulnerability",
+      "express"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Hardcoded Secrets & Passwords in Express.js",
+    "permalink": "/docs/Express/express-hardcoded-secrets"
+  },
+  "next": {
+    "title": "Path Traversal in Express.js",
+    "permalink": "/docs/Express/express-path-traversal"
+  }
+}

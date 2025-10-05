@@ -1,0 +1,39 @@
+{
+  "id": "spring-boot/New Folder With Items/spring-boot-sql-injection",
+  "title": "SQL Injection",
+  "description": "Perfect 😄 — here’s the full updated SQL Injection vulnerability triaging playbook entry for Spring Boot applications, now including ORM-safe examples inside the secure implementation section.",
+  "source": "@site/docs/spring-boot/New Folder With Items/sql-injection.md",
+  "sourceDirName": "spring-boot/New Folder With Items",
+  "slug": "/spring-boot/New Folder With Items/spring-boot-sql-injection",
+  "permalink": "/docs/spring-boot/New Folder With Items/spring-boot-sql-injection",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "sql-injection",
+      "permalink": "/docs/tags/sql-injection"
+    },
+    {
+      "inline": true,
+      "label": "database",
+      "permalink": "/docs/tags/database"
+    },
+    {
+      "inline": true,
+      "label": "spring-boot",
+      "permalink": "/docs/tags/spring-boot"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "spring-boot-sql-injection",
+    "title": "SQL Injection",
+    "sidebar_label": "SQL Injection",
+    "tags": [
+      "sql-injection",
+      "database",
+      "spring-boot"
+    ]
+  }
+}

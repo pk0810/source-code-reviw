@@ -1,0 +1,23 @@
+{
+  "id": "triage/triage-overview",
+  "title": "AppSec Triage Overview",
+  "description": "Welcome to the Internal Triage Docs for the AppSec team.",
+  "source": "@site/docs/triage/index.md",
+  "sourceDirName": "triage",
+  "slug": "/triage/",
+  "permalink": "/docs/triage/",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "triage-overview",
+    "title": "AppSec Triage Overview",
+    "sidebar_label": "Overview"
+  },
+  "sidebar": "docs",
+  "next": {
+    "title": "Setup",
+    "permalink": "/docs/triage/triage-setup"
+  }
+}

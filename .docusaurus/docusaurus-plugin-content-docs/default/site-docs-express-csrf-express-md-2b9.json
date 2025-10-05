@@ -1,0 +1,48 @@
+{
+  "id": "Express/express-csrf",
+  "title": "CSRF in Express.js",
+  "description": "Cross-Site Request Forgery (CSRF) risks in Express.js apps with cookie-based auth.",
+  "source": "@site/docs/Express/csrf-express.md",
+  "sourceDirName": "Express",
+  "slug": "/Express/express-csrf",
+  "permalink": "/docs/Express/express-csrf",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "express",
+      "permalink": "/docs/tags/express"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "express-csrf",
+    "title": "CSRF in Express.js",
+    "description": "Cross-Site Request Forgery (CSRF) risks in Express.js apps with cookie-based auth.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "express"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Express",
+    "permalink": "/docs/express/"
+  },
+  "next": {
+    "title": "Hardcoded Secrets & Passwords in Express.js",
+    "permalink": "/docs/Express/express-hardcoded-secrets"
+  }
+}

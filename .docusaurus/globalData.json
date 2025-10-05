@@ -1,0 +1,208 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "triage/triage-overview",
+          "docs": [
+            {
+              "id": "Asp-net-core/csrf-aspnetcore",
+              "path": "/docs/Asp-net-core/csrf-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Asp-net-core/insecure-deserialization-aspnetcore",
+              "path": "/docs/Asp-net-core/insecure-deserialization-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Asp-net-core/path-traversal-aspnetcore",
+              "path": "/docs/Asp-net-core/path-traversal-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Asp-net-core/sql-injection-aspnetcore",
+              "path": "/docs/Asp-net-core/sql-injection-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Asp-net-core/ssrf-aspnetcore",
+              "path": "/docs/Asp-net-core/ssrf-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Asp-net-core/xss-aspnetcore",
+              "path": "/docs/Asp-net-core/xss-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Asp-net-core/xxe-aspnetcore",
+              "path": "/docs/Asp-net-core/xxe-aspnetcore",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-csrf",
+              "path": "/docs/django/django-csrf",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-hardcoded-secrets",
+              "path": "/docs/django/django-hardcoded-secrets",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-insecure-deserialization",
+              "path": "/docs/django/django-insecure-deserialization",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-path-traversal",
+              "path": "/docs/django/django-path-traversal",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-sql-injection",
+              "path": "/docs/django/django-sql-injection",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-ssrf",
+              "path": "/docs/django/django-ssrf",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-xss",
+              "path": "/docs/django/django-xss",
+              "sidebar": "docs"
+            },
+            {
+              "id": "django/django-xxe",
+              "path": "/docs/django/django-xxe",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-csrf",
+              "path": "/docs/Express/express-csrf",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-hardcoded-secrets",
+              "path": "/docs/Express/express-hardcoded-secrets",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-insecure-deserialization",
+              "path": "/docs/Express/express-insecure-deserialization",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-path-traversal",
+              "path": "/docs/Express/express-path-traversal",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-sql-injection",
+              "path": "/docs/Express/express-sql-injection",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-ssrf",
+              "path": "/docs/Express/express-ssrf",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-xss",
+              "path": "/docs/Express/express-xss",
+              "sidebar": "docs"
+            },
+            {
+              "id": "Express/express-xxe",
+              "path": "/docs/Express/express-xxe",
+              "sidebar": "docs"
+            },
+            {
+              "id": "spring-boot/spring-boot-csrf",
+              "path": "/docs/spring-boot/spring-boot-csrf",
+              "sidebar": "docs"
+            },
+            {
+              "id": "spring-boot/spring-boot-hardcoded-credentails",
+              "path": "/docs/spring-boot/spring-boot-hardcoded-credentails",
+              "sidebar": "docs"
+            },
+            {
+              "id": "spring-boot/spring-boot-hardcoded-secrets",
+              "path": "/docs/spring-boot/spring-boot-hardcoded-secrets",
+              "sidebar": "docs"
+            },
+            {
+              "id": "spring-boot/spring-boot-path-traversal",
+              "path": "/docs/spring-boot/spring-boot-path-traversal",
+              "sidebar": "docs"
+            },
+            {
+              "id": "spring-boot/spring-boot-sql-injection",
+              "path": "/docs/spring-boot/spring-boot-sql-injection",
+              "sidebar": "docs"
+            },
+            {
+              "id": "triage/triage-examples",
+              "path": "/docs/triage/triage-examples",
+              "sidebar": "docs"
+            },
+            {
+              "id": "triage/triage-overview",
+              "path": "/docs/triage/",
+              "sidebar": "docs"
+            },
+            {
+              "id": "triage/triage-setup",
+              "path": "/docs/triage/triage-setup",
+              "sidebar": "docs"
+            },
+            {
+              "id": "triage/triage-troubleshooting",
+              "path": "/docs/triage/triage-troubleshooting",
+              "sidebar": "docs"
+            },
+            {
+              "id": "/spring-boot/",
+              "path": "/docs/spring-boot/",
+              "sidebar": "docs"
+            },
+            {
+              "id": "/asp-net-core/",
+              "path": "/docs/asp-net-core/",
+              "sidebar": "docs"
+            },
+            {
+              "id": "/django/",
+              "path": "/docs/django/",
+              "sidebar": "docs"
+            },
+            {
+              "id": "/express/",
+              "path": "/docs/express/",
+              "sidebar": "docs"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "docs": {
+              "link": {
+                "path": "/docs/triage/",
+                "label": "triage/triage-overview"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

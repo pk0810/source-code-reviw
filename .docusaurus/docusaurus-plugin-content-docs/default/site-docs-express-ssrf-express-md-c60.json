@@ -1,0 +1,48 @@
+{
+  "id": "Express/express-ssrf",
+  "title": "SSRF in Express.js",
+  "description": "Server-Side Request Forgery risks for Express.js apps fetching user-supplied URLs.",
+  "source": "@site/docs/Express/ssrf-express.md",
+  "sourceDirName": "Express",
+  "slug": "/Express/express-ssrf",
+  "permalink": "/docs/Express/express-ssrf",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "express",
+      "permalink": "/docs/tags/express"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "express-ssrf",
+    "title": "SSRF in Express.js",
+    "description": "Server-Side Request Forgery risks for Express.js apps fetching user-supplied URLs.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "express"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "SQL Injection in Express.js",
+    "permalink": "/docs/Express/express-sql-injection"
+  },
+  "next": {
+    "title": "Cross-Site Scripting (XSS) in Express.js",
+    "permalink": "/docs/Express/express-xss"
+  }
+}

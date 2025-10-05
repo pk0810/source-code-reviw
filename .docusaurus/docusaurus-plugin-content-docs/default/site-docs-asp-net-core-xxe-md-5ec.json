@@ -1,0 +1,54 @@
+{
+  "id": "Asp-net-core/xxe-aspnetcore",
+  "title": "XML External Entity (XXE) in ASP.NET Core",
+  "description": "Vulnerability triage playbook entry for XML External Entity (XXE) in ASP.NET Core applications — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/Asp-net-core/XXE.md",
+  "sourceDirName": "Asp-net-core",
+  "slug": "/Asp-net-core/xxe-aspnetcore",
+  "permalink": "/docs/Asp-net-core/xxe-aspnetcore",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "xxe",
+      "permalink": "/docs/tags/xxe"
+    },
+    {
+      "inline": true,
+      "label": "aspnetcore",
+      "permalink": "/docs/tags/aspnetcore"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "xxe-aspnetcore",
+    "title": "XML External Entity (XXE) in ASP.NET Core",
+    "description": "Vulnerability triage playbook entry for XML External Entity (XXE) in ASP.NET Core applications — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "xxe",
+      "aspnetcore"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "SQL Injection in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/sql-injection-aspnetcore"
+  },
+  "next": {
+    "title": "Path Traversal in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/path-traversal-aspnetcore"
+  }
+}

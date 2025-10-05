@@ -1,0 +1,10 @@
+{
+  "label": "Spring Boot",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "slug": "/spring-boot/",
+    "title": "Spring Boot Security Issues",
+    "description": "Triage and remediation docs for common Spring Boot vulnerabilities."
+  }
+}

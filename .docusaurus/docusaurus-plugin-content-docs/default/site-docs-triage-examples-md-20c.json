@@ -1,0 +1,27 @@
+{
+  "id": "triage/triage-examples",
+  "title": "AppSec Triage Examples",
+  "description": "Example 1: DAST Vulnerability (XSS)",
+  "source": "@site/docs/triage/examples.md",
+  "sourceDirName": "triage",
+  "slug": "/triage/triage-examples",
+  "permalink": "/docs/triage/triage-examples",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "triage-examples",
+    "title": "AppSec Triage Examples",
+    "sidebar_label": "Examples"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Troubleshooting",
+    "permalink": "/docs/triage/triage-troubleshooting"
+  },
+  "next": {
+    "title": "Spring Boot",
+    "permalink": "/docs/spring-boot/"
+  }
+}

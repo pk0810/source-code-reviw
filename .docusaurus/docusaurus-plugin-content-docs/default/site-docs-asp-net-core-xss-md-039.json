@@ -1,0 +1,54 @@
+{
+  "id": "Asp-net-core/xss-aspnetcore",
+  "title": "Cross-Site Scripting (XSS) in ASP.NET Core",
+  "description": "Vulnerability triage playbook entry for Cross-Site Scripting (XSS) in ASP.NET Core applications — reflected, stored, and DOM XSS detection and mitigation.",
+  "source": "@site/docs/Asp-net-core/XSS.md",
+  "sourceDirName": "Asp-net-core",
+  "slug": "/Asp-net-core/xss-aspnetcore",
+  "permalink": "/docs/Asp-net-core/xss-aspnetcore",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "xss",
+      "permalink": "/docs/tags/xss"
+    },
+    {
+      "inline": true,
+      "label": "aspnetcore",
+      "permalink": "/docs/tags/aspnetcore"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "xss-aspnetcore",
+    "title": "Cross-Site Scripting (XSS) in ASP.NET Core",
+    "description": "Vulnerability triage playbook entry for Cross-Site Scripting (XSS) in ASP.NET Core applications — reflected, stored, and DOM XSS detection and mitigation.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "xss",
+      "aspnetcore"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Path Traversal in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/path-traversal-aspnetcore"
+  },
+  "next": {
+    "title": "Server-Side Request Forgery (SSRF) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/ssrf-aspnetcore"
+  }
+}

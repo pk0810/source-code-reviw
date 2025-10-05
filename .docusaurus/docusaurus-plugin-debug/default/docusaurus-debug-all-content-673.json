@@ -1,0 +1,177 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/docs",
+          "tagsPath": "/docs/tags",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "/Users/mac/Downloads/appsec-triage-site/sidebars.js",
+          "contentPath": "/Users/mac/Downloads/appsec-triage-site/docs",
+          "contentPathLocalized": "/Users/mac/Downloads/appsec-triage-site/i18n/en/docusaurus-plugin-content-docs/current",
+          "docs": [
+            {
+              "unversionedId": "triage/triage-examples",
+              "id": "triage/triage-examples",
+              "title": "AppSec Triage Examples",
+              "description": "Example 1: DAST Vulnerability (XSS)",
+              "source": "@site/docs/triage/examples.md",
+              "sourceDirName": "triage",
+              "slug": "/triage/triage-examples",
+              "permalink": "/docs/triage/triage-examples",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "triage-examples",
+                "title": "AppSec Triage Examples",
+                "sidebar_label": "Examples"
+              },
+              "sidebar": "docs",
+              "previous": {
+                "title": "Troubleshooting",
+                "permalink": "/docs/triage/triage-troubleshooting"
+              }
+            },
+            {
+              "unversionedId": "triage/triage-overview",
+              "id": "triage/triage-overview",
+              "title": "AppSec Triage Overview",
+              "description": "Welcome to the Internal Triage Docs for the AppSec team.",
+              "source": "@site/docs/triage/index.md",
+              "sourceDirName": "triage",
+              "slug": "/triage/",
+              "permalink": "/docs/triage/",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "triage-overview",
+                "title": "AppSec Triage Overview",
+                "sidebar_label": "Overview"
+              },
+              "sidebar": "docs",
+              "next": {
+                "title": "Setup",
+                "permalink": "/docs/triage/triage-setup"
+              }
+            },
+            {
+              "unversionedId": "triage/triage-setup",
+              "id": "triage/triage-setup",
+              "title": "Local Setup Guide",
+              "description": "Follow these steps to run the Internal Triage Docs locally.",
+              "source": "@site/docs/triage/setup.md",
+              "sourceDirName": "triage",
+              "slug": "/triage/triage-setup",
+              "permalink": "/docs/triage/triage-setup",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "triage-setup",
+                "title": "Local Setup Guide",
+                "sidebar_label": "Setup"
+              },
+              "sidebar": "docs",
+              "previous": {
+                "title": "Overview",
+                "permalink": "/docs/triage/"
+              },
+              "next": {
+                "title": "Troubleshooting",
+                "permalink": "/docs/triage/triage-troubleshooting"
+              }
+            },
+            {
+              "unversionedId": "triage/triage-troubleshooting",
+              "id": "triage/triage-troubleshooting",
+              "title": "Troubleshooting Guide",
+              "description": "⚠️ Issue: Module not found",
+              "source": "@site/docs/triage/troubleshooting.md",
+              "sourceDirName": "triage",
+              "slug": "/triage/triage-troubleshooting",
+              "permalink": "/docs/triage/triage-troubleshooting",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "triage-troubleshooting",
+                "title": "Troubleshooting Guide",
+                "sidebar_label": "Troubleshooting"
+              },
+              "sidebar": "docs",
+              "previous": {
+                "title": "Setup",
+                "permalink": "/docs/triage/triage-setup"
+              },
+              "next": {
+                "title": "Examples",
+                "permalink": "/docs/triage/triage-examples"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "docs": [
+              {
+                "type": "category",
+                "label": "Triage",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "triage/triage-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "triage/triage-setup"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "triage/triage-troubleshooting"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "triage/triage-examples"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [],
+      "blogListPaginated": [],
+      "blogTags": {},
+      "blogTagsListPath": "/blog/tags",
+      "blogTagsPaginated": []
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/triage",
+        "source": "@site/src/pages/triage.js"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

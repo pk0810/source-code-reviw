@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/abtesting/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/client-abtesting/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/client-insights/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/client-query-suggestions/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/ingestion/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/monitoring/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@algolia/requester-fetch/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@emnapi" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@napi-rs" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@tybys" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/@types/express/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/ajv-formats/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/execa/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/global-dirs/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/mini-css-extract-plugin/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/node_modules/postcss-loader/node_modules" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.11" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

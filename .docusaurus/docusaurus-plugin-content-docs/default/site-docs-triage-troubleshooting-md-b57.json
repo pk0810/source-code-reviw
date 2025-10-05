@@ -1,0 +1,27 @@
+{
+  "id": "triage/triage-troubleshooting",
+  "title": "Troubleshooting Guide",
+  "description": "⚠️ Issue: Module not found",
+  "source": "@site/docs/triage/troubleshooting.md",
+  "sourceDirName": "triage",
+  "slug": "/triage/triage-troubleshooting",
+  "permalink": "/docs/triage/triage-troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "triage-troubleshooting",
+    "title": "Troubleshooting Guide",
+    "sidebar_label": "Troubleshooting"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Setup",
+    "permalink": "/docs/triage/triage-setup"
+  },
+  "next": {
+    "title": "Examples",
+    "permalink": "/docs/triage/triage-examples"
+  }
+}

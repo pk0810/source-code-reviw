@@ -1,0 +1,54 @@
+{
+  "id": "django/django-ssrf",
+  "title": "SSRF in Django",
+  "description": "Vulnerability triage playbook entry for Server‑Side Request Forgery (SSRF) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/django/ssrf.md",
+  "sourceDirName": "django",
+  "slug": "/django/django-ssrf",
+  "permalink": "/docs/django/django-ssrf",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "ssrf",
+      "permalink": "/docs/tags/ssrf"
+    },
+    {
+      "inline": true,
+      "label": "django",
+      "permalink": "/docs/tags/django"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "django-ssrf",
+    "title": "SSRF in Django",
+    "description": "Vulnerability triage playbook entry for Server‑Side Request Forgery (SSRF) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "ssrf",
+      "django"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "CSRF in Django",
+    "permalink": "/docs/django/django-csrf"
+  },
+  "next": {
+    "title": "Hardcoded Secrets & Passwords in Django",
+    "permalink": "/docs/django/django-hardcoded-secrets"
+  }
+}

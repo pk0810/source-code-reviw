@@ -1,0 +1,44 @@
+{
+  "id": "spring-boot/spring-boot-path-traversal",
+  "title": "Path Traversal",
+  "description": "---",
+  "source": "@site/docs/spring-boot/Path-traversal.mdx",
+  "sourceDirName": "spring-boot",
+  "slug": "/spring-boot/spring-boot-path-traversal",
+  "permalink": "/docs/spring-boot/spring-boot-path-traversal",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "path-traversal",
+      "permalink": "/docs/tags/path-traversal"
+    },
+    {
+      "inline": true,
+      "label": "file",
+      "permalink": "/docs/tags/file"
+    },
+    {
+      "inline": true,
+      "label": "spring-boot",
+      "permalink": "/docs/tags/spring-boot"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "spring-boot-path-traversal",
+    "title": "Path Traversal",
+    "sidebar_label": "Path Traversal",
+    "tags": [
+      "path-traversal",
+      "file",
+      "spring-boot"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Examples",
+    "permalink": "/docs/triage/triage-examples"
+  }
+}

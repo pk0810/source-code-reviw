@@ -1,0 +1,54 @@
+{
+  "id": "django/django-csrf",
+  "title": "CSRF in Django",
+  "description": "Vulnerability triage playbook entry for Cross‑Site Request Forgery (CSRF) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/django/csrf.md",
+  "sourceDirName": "django",
+  "slug": "/django/django-csrf",
+  "permalink": "/docs/django/django-csrf",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "csrf",
+      "permalink": "/docs/tags/csrf"
+    },
+    {
+      "inline": true,
+      "label": "django",
+      "permalink": "/docs/tags/django"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "django-csrf",
+    "title": "CSRF in Django",
+    "description": "Vulnerability triage playbook entry for Cross‑Site Request Forgery (CSRF) in Django applications — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "csrf",
+      "django"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "django",
+    "permalink": "/docs/django/"
+  },
+  "next": {
+    "title": "SSRF in Django",
+    "permalink": "/docs/django/django-ssrf"
+  }
+}

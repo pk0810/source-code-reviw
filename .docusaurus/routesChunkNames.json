@@ -1,0 +1,306 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/search-822": {
+    "__comp": "__comp---theme-search-page-1-a-4-d6f",
+    "__context": {
+      "plugin": "plugin---search-138-688"
+    }
+  },
+  "/triage-4e3": {
+    "__comp": "__comp---site-src-pages-triage-js-87-c-502",
+    "__context": {
+      "plugin": "plugin---triagea-74-aa4"
+    },
+    "config": "config---triage-5-e-9-e57"
+  },
+  "/docs-c6e": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/docs-782": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---docs-005-788"
+  },
+  "/docs/tags-fce": {
+    "__comp": "__comp---theme-doc-tags-list-page-372-89e",
+    "__props": "__props---docs-tags-898-65c"
+  },
+  "/docs/tags/aspnetcore-112": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-aspnetcorea-10-e4d"
+  },
+  "/docs/tags/credentials-259": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-credentials-5-c-1-210"
+  },
+  "/docs/tags/csrf-c99": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-csrf-161-c07"
+  },
+  "/docs/tags/database-7e1": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-database-76-b-baf"
+  },
+  "/docs/tags/django-d92": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-django-6-e-5-dc1"
+  },
+  "/docs/tags/express-80e": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-expressdab-331"
+  },
+  "/docs/tags/file-bb4": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-filec-8-a-dc4"
+  },
+  "/docs/tags/hardcoded-secrets-654": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-hardcoded-secretsdaa-f78"
+  },
+  "/docs/tags/insecure-deserialization-d1b": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-insecure-deserialization-9-f-1-33b"
+  },
+  "/docs/tags/path-traversal-647": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-path-traversal-5-f-8-d7e"
+  },
+  "/docs/tags/secrets-f7e": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-secrets-49-a-90f"
+  },
+  "/docs/tags/security-056": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-security-1-d-1-e24"
+  },
+  "/docs/tags/sensitive-data-c91": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-sensitive-datad-60-b2a"
+  },
+  "/docs/tags/spring-boot-728": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-spring-boot-4-f-5-8ed"
+  },
+  "/docs/tags/sql-injection-28c": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-sql-injection-2-b-8-a4c"
+  },
+  "/docs/tags/ssrf-7f3": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-ssrfbf-5-cfa"
+  },
+  "/docs/tags/vulnerability-c1c": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-vulnerability-5-c-7-2b6"
+  },
+  "/docs/tags/web-989": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-webc-2-d-5b4"
+  },
+  "/docs/tags/xss-128": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-xss-708-d59"
+  },
+  "/docs/tags/xxe-9fc": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-xxe-6-fa-cfe"
+  },
+  "/docs-78d": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/asp-net-core/-2f9": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-asp-net-core-29-b-05c"
+  },
+  "/docs/Asp-net-core/csrf-aspnetcore-b19": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-csrf-aspnetcorefe-7-88a"
+  },
+  "/docs/Asp-net-core/insecure-deserialization-aspnetcore-bbf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-insecure-deserialization-aspnetcoree-1-d-0e7"
+  },
+  "/docs/Asp-net-core/path-traversal-aspnetcore-981": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-path-traversal-aspnetcore-6-a-5-fad"
+  },
+  "/docs/Asp-net-core/sql-injection-aspnetcore-326": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-sql-injection-aspnetcore-44-e-a94"
+  },
+  "/docs/Asp-net-core/ssrf-aspnetcore-aaf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-ssrf-aspnetcore-574-298"
+  },
+  "/docs/Asp-net-core/xss-aspnetcore-3d7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-xss-aspnetcore-039-3d0"
+  },
+  "/docs/Asp-net-core/xxe-aspnetcore-28d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-asp-net-core-xxe-aspnetcore-5-ec-92a"
+  },
+  "/docs/django/-a1c": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-django-0-a-7-c4a"
+  },
+  "/docs/django/django-csrf-eb4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-csrf-67-f-ee9"
+  },
+  "/docs/django/django-hardcoded-secrets-865": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-hardcoded-secrets-794-471"
+  },
+  "/docs/django/django-insecure-deserialization-600": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-insecure-deserialization-9-c-0-bc0"
+  },
+  "/docs/django/django-path-traversal-566": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-path-traversalc-9-c-40e"
+  },
+  "/docs/django/django-sql-injection-aac": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-sql-injectiona-8-e-f1c"
+  },
+  "/docs/django/django-ssrf-893": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-ssrfc-17-6c2"
+  },
+  "/docs/django/django-xss-a18": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-xss-9-d-2-927"
+  },
+  "/docs/django/django-xxe-961": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-django-django-xxee-9-b-a19"
+  },
+  "/docs/express/-006": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-express-811-8a0"
+  },
+  "/docs/Express/express-csrf-5cc": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-csrf-2-b-9-19b"
+  },
+  "/docs/Express/express-hardcoded-secrets-f4f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-hardcoded-secretsf-74-3ae"
+  },
+  "/docs/Express/express-insecure-deserialization-7c5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-insecure-deserialization-32-e-845"
+  },
+  "/docs/Express/express-path-traversal-5fa": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-path-traversalec-4-821"
+  },
+  "/docs/Express/express-sql-injection-790": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-sql-injection-44-c-1ad"
+  },
+  "/docs/Express/express-ssrf-c30": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-ssrfc-60-e3f"
+  },
+  "/docs/Express/express-xss-355": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-xssbbc-fd7"
+  },
+  "/docs/Express/express-xxe-9ad": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-express-xxe-91-e-b8d"
+  },
+  "/docs/spring-boot/-b2c": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-spring-boot-e-48-53d"
+  },
+  "/docs/spring-boot/spring-boot-csrf-272": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-spring-boot-spring-boot-csrfab-4-732"
+  },
+  "/docs/spring-boot/spring-boot-hardcoded-credentails-a44": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-spring-boot-spring-boot-hardcoded-credentails-4-c-0-776"
+  },
+  "/docs/spring-boot/spring-boot-hardcoded-secrets-3d7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-spring-boot-spring-boot-hardcoded-secretsa-77-c51"
+  },
+  "/docs/spring-boot/spring-boot-path-traversal-808": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-spring-boot-spring-boot-path-traversal-48-c-ab8"
+  },
+  "/docs/spring-boot/spring-boot-sql-injection-040": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-spring-boot-spring-boot-sql-injection-8-c-6-b12"
+  },
+  "/docs/triage/-236": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-triage-982-924"
+  },
+  "/docs/triage/triage-examples-ae5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-triage-triage-examples-20-c-848"
+  },
+  "/docs/triage/triage-setup-f88": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-triage-triage-setup-31-a-387"
+  },
+  "/docs/triage/triage-troubleshooting-379": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-triage-triage-troubleshootingb-57-389"
+  },
+  "/-2e1": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---triagea-74-aa4"
+    },
+    "config": "config---triage-5-e-9-e57"
+  }
+}

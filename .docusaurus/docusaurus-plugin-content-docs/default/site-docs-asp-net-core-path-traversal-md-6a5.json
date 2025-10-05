@@ -1,0 +1,48 @@
+{
+  "id": "Asp-net-core/path-traversal-aspnetcore",
+  "title": "Path Traversal in ASP.NET Core",
+  "description": "Vulnerability triage playbook entry for Path Traversal in ASP.NET Core applications, including exploit paths, detection, and remediation techniques.",
+  "source": "@site/docs/Asp-net-core/Path-traversal.md",
+  "sourceDirName": "Asp-net-core",
+  "slug": "/Asp-net-core/path-traversal-aspnetcore",
+  "permalink": "/docs/Asp-net-core/path-traversal-aspnetcore",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "path-traversal",
+      "permalink": "/docs/tags/path-traversal"
+    },
+    {
+      "inline": true,
+      "label": "aspnetcore",
+      "permalink": "/docs/tags/aspnetcore"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "path-traversal-aspnetcore",
+    "title": "Path Traversal in ASP.NET Core",
+    "description": "Vulnerability triage playbook entry for Path Traversal in ASP.NET Core applications, including exploit paths, detection, and remediation techniques.",
+    "tags": [
+      "security",
+      "path-traversal",
+      "aspnetcore"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "XML External Entity (XXE) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/xxe-aspnetcore"
+  },
+  "next": {
+    "title": "Cross-Site Scripting (XSS) in ASP.NET Core",
+    "permalink": "/docs/Asp-net-core/xss-aspnetcore"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Express/express-sql-injection",
+  "title": "SQL Injection in Express.js",
+  "description": "when untrusted input is used to build SQL queries in Node/Express apps.",
+  "source": "@site/docs/Express/sql-injection-express.md",
+  "sourceDirName": "Express",
+  "slug": "/Express/express-sql-injection",
+  "permalink": "/docs/Express/express-sql-injection",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "express",
+      "permalink": "/docs/tags/express"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "express-sql-injection",
+    "title": "SQL Injection in Express.js",
+    "description": "when untrusted input is used to build SQL queries in Node/Express apps.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "express"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Path Traversal in Express.js",
+    "permalink": "/docs/Express/express-path-traversal"
+  },
+  "next": {
+    "title": "SSRF in Express.js",
+    "permalink": "/docs/Express/express-ssrf"
+  }
+}

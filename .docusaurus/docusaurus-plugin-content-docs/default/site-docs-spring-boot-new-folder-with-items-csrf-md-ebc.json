@@ -1,0 +1,45 @@
+{
+  "id": "spring-boot/New Folder With Items/spring-boot-csrf",
+  "title": "Cross-Site Request Forgery (CSRF)",
+  "description": "---",
+  "source": "@site/docs/spring-boot/New Folder With Items/csrf.md",
+  "sourceDirName": "spring-boot/New Folder With Items",
+  "slug": "/spring-boot/New Folder With Items/spring-boot-csrf",
+  "permalink": "/docs/spring-boot/New Folder With Items/spring-boot-csrf",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "spring-boot",
+      "permalink": "/docs/tags/spring-boot"
+    },
+    {
+      "inline": true,
+      "label": "web",
+      "permalink": "/docs/tags/web"
+    },
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "csrf",
+      "permalink": "/docs/tags/csrf"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "spring-boot-csrf",
+    "title": "Cross-Site Request Forgery (CSRF)",
+    "sidebar_label": "CSRF",
+    "tags": [
+      "spring-boot",
+      "web",
+      "security",
+      "csrf"
+    ]
+  }
+}

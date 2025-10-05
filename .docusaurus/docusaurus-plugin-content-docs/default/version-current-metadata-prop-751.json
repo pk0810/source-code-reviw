@@ -1,0 +1,72 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "docs": [
+      {
+        "type": "category",
+        "label": "Triage",
+        "items": [
+          {
+            "type": "link",
+            "label": "Overview",
+            "href": "/docs/triage/",
+            "docId": "triage/triage-overview"
+          },
+          {
+            "type": "link",
+            "label": "Setup",
+            "href": "/docs/triage/triage-setup",
+            "docId": "triage/triage-setup"
+          },
+          {
+            "type": "link",
+            "label": "Troubleshooting",
+            "href": "/docs/triage/triage-troubleshooting",
+            "docId": "triage/triage-troubleshooting"
+          },
+          {
+            "type": "link",
+            "label": "Examples",
+            "href": "/docs/triage/triage-examples",
+            "docId": "triage/triage-examples"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "triage/triage-examples": {
+      "id": "triage/triage-examples",
+      "title": "AppSec Triage Examples",
+      "description": "Example 1: DAST Vulnerability (XSS)",
+      "sidebar": "docs"
+    },
+    "triage/triage-overview": {
+      "id": "triage/triage-overview",
+      "title": "AppSec Triage Overview",
+      "description": "Welcome to the Internal Triage Docs for the AppSec team.",
+      "sidebar": "docs"
+    },
+    "triage/triage-setup": {
+      "id": "triage/triage-setup",
+      "title": "Local Setup Guide",
+      "description": "Follow these steps to run the Internal Triage Docs locally.",
+      "sidebar": "docs"
+    },
+    "triage/triage-troubleshooting": {
+      "id": "triage/triage-troubleshooting",
+      "title": "Troubleshooting Guide",
+      "description": "⚠️ Issue: Module not found",
+      "sidebar": "docs"
+    }
+  }
+}

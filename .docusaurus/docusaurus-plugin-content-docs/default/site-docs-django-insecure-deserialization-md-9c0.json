@@ -1,0 +1,54 @@
+{
+  "id": "django/django-insecure-deserialization",
+  "title": "Insecure Deserialization in Django",
+  "description": "Vulnerability triage playbook entry for Insecure Deserialization in Django applications — attack scenarios, detection clues, and remediation guidance.",
+  "source": "@site/docs/django/insecure-deserialization.md",
+  "sourceDirName": "django",
+  "slug": "/django/django-insecure-deserialization",
+  "permalink": "/docs/django/django-insecure-deserialization",
+  "draft": false,
+  "unlisted": false,
+  "tags": [
+    {
+      "inline": true,
+      "label": "security",
+      "permalink": "/docs/tags/security"
+    },
+    {
+      "inline": true,
+      "label": "vulnerability",
+      "permalink": "/docs/tags/vulnerability"
+    },
+    {
+      "inline": true,
+      "label": "insecure-deserialization",
+      "permalink": "/docs/tags/insecure-deserialization"
+    },
+    {
+      "inline": true,
+      "label": "django",
+      "permalink": "/docs/tags/django"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "id": "django-insecure-deserialization",
+    "title": "Insecure Deserialization in Django",
+    "description": "Vulnerability triage playbook entry for Insecure Deserialization in Django applications — attack scenarios, detection clues, and remediation guidance.",
+    "tags": [
+      "security",
+      "vulnerability",
+      "insecure-deserialization",
+      "django"
+    ]
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Hardcoded Secrets & Passwords in Django",
+    "permalink": "/docs/django/django-hardcoded-secrets"
+  },
+  "next": {
+    "title": "Path Traversal in Django",
+    "permalink": "/docs/django/django-path-traversal"
+  }
+}
